@@ -1,0 +1,31 @@
+<?php declare(strict_types=1);
+
+/**
+ * Local Configuration Overrides
+ *
+ * Copy this file to conf_local.php and edit the values below to customize
+ * your ganglia-lite deployment. Any keys set here will override defaults
+ * from conf_default.php.
+ *
+ * Example overrides:
+ */
+
+// Path to RRD files
+// $conf['rrds'] = '/var/lib/ganglia-lite/rrds';
+
+// Path to SQLite state database
+// $conf['sqlite_db'] = '/var/lib/ganglia-lite/state.db';
+
+// Default cluster name to display
+// $conf['cluster_name'] = 'My Production Cluster';
+
+// Path to rrdtool binary
+// $conf['rrdtool'] = '/usr/bin/rrdtool';
+
+// Page auto-refresh interval in seconds
+// $conf['default_refresh'] = 300;
+
+// Strip domain from hostnames in display
+// $conf['strip_domainname'] = false;
+
+// Add your custom overrides below:

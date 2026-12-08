@@ -1,0 +1,368 @@
+/* ganglia-lite — Cascading Style Sheet
+   Preserves the classic Ganglia visual style. */
+
+body {
+  font: 91% "Trebuchet MS", sans-serif;
+  margin: 5px;
+}
+
+.page-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5px;
+  text-align: left;
+}
+
+a:link    { color: rgb(32,41,204);  text-decoration: none; }
+a:visited { color: rgb(51,51,204);  text-decoration: none; }
+a:active  { color: rgb(204,205,226); text-decoration: none; }
+
+h1 {
+  font: bold 18pt/22pt helvetica, sans-serif;
+  color: rgb(12,17,142);
+  margin-bottom: 2mm;
+}
+
+h2 {
+  font: bold 14pt/16pt helvetica;
+  color: rgb(12,17,142);
+  margin-left: 0.1em;
+  margin-right: 0.1em;
+  text-align: center;
+}
+
+h3 {
+  font: bold 12pt/15pt helvetica, sans-serif;
+  text-align: left;
+  margin-left: 3mm;
+  color: rgb(247,142,14);
+}
+
+h4 {
+  font: bold 12pt/14pt helvetica;
+  color: rgb(12,17,142);
+  margin-left: 0.1em;
+  margin-right: 0.1em;
+}
+
+small {
+  font: 10pt/12pt arial, helvetica, sans-serif;
+}
+
+/* ---------------------------------------------------------------------------
+   Table cell classes
+   --------------------------------------------------------------------------- */
+
+td.title {
+  font-size: larger;
+  font-weight: normal;
+  background: rgb(238,238,238);
+  text-align: center;
+}
+
+td.metric {
+  background: rgb(217,218,224);
+  padding: 2mm;
+}
+
+td.cluster {
+  background: rgb(238,238,238);
+}
+
+td.grid {
+  vertical-align: top;
+  background: rgb(204,204,255);
+  font-size: 13pt;
+}
+
+td.self {
+  vertical-align: top;
+  text-align: center;
+  background: rgb(255,153,153);
+}
+
+td.even { background: rgb(201,205,234); }
+td.odd  { background: rgb(217,218,224); }
+
+td.small {
+  font: 10pt/12pt times, serif;
+}
+
+/* Load color levels — host heatmap cells */
+td.L1  { background: rgb(184,249,119); }
+td.L2  { background: rgb(213,249,119); }
+td.L3  { background: rgb(228,249,119); }
+td.L4  { background: rgb(245,249,119); }
+td.L5  { background: rgb(249,239,119); }
+td.L6  { background: rgb(249,219,119); }
+td.L7  { background: rgb(249,202,119); }
+td.L8  { background: rgb(249,182,119); }
+td.L9  { background: rgb(249,152,119); }
+td.L10 { background: rgb(249,124,119); }
+
+td.down {
+  background: rgb(255,153,153);
+}
+
+th {
+  font: bold 12pt/14pt helvetica, sans-serif;
+  color: rgb(238,238,238);
+  background: rgb(80,80,80);
+  border: thin solid rgb(47,47,47);
+}
+
+td em {
+  font: 8pt/10pt helvetica, sans-serif;
+  color: rgb(31,31,112);
+  font-style: normal;
+}
+
+td strong {
+  color: rgb(31,31,112);
+  font-style: normal;
+}
+
+.footer {
+  font: 10pt/12pt helvetica, sans-serif;
+  color: rgb(100,100,100);
+}
+
+table {
+  font-size: 1em !important;
+}
+
+.nobr {
+  white-space: nowrap;
+}
+
+.noborder {
+  border: 0;
+}
+
+/* ---------------------------------------------------------------------------
+   Header / navigation
+   --------------------------------------------------------------------------- */
+
+.header-bar {
+  background: rgb(238,238,238);
+  padding: 4px 8px;
+  border-bottom: 1px solid rgb(200,200,200);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: flex-end;
+  text-align: left;
+}
+
+.header-logo {
+  height: 60px;
+  width: 60px;
+  margin-right: 16px;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+
+.header-bar h2 {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  font-size: 18pt;
+}
+
+.breadcrumb {
+  font-size: 13pt;
+  color: rgb(12,17,142);
+}
+
+.breadcrumb b {
+  margin: 0 2px;
+}
+
+.nav-controls {
+  margin: 6px 0;
+  padding: 4px 0;
+  text-align: left;
+}
+
+.nav-controls form {
+  display: inline;
+}
+
+.nav-controls select {
+  font-size: 11pt;
+}
+
+.header_btn {
+  font-size: 11pt;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+select {
+  font-size: 11pt;
+}
+
+/* ---------------------------------------------------------------------------
+   Cluster / meta view cards
+   --------------------------------------------------------------------------- */
+
+.cluster-card {
+  border: 1px solid rgb(200,200,200);
+  margin: 4px;
+  padding: 6px;
+  vertical-align: top;
+}
+
+.cluster-card h3 {
+  margin: 0 0 4px 0;
+}
+
+/* ---------------------------------------------------------------------------
+   Load color legend (cluster view)
+   --------------------------------------------------------------------------- */
+
+table.load-legend {
+  display: inline-table;
+  border-collapse: collapse;
+  margin: 0 auto 6px auto;
+}
+
+table.load-legend td {
+  padding: 3px 12px;
+  font-size: 9pt;
+  text-align: center;
+  border: 1px solid rgb(200,200,200);
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------------------------
+   Host grid in cluster view
+   --------------------------------------------------------------------------- */
+
+table.host-grid {
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+
+table.host-grid td {
+  padding: 2px 4px;
+  text-align: center;
+  vertical-align: top;
+  border: 1px solid rgb(220,220,220);
+}
+
+table.host-grid td a {
+  display: block;
+}
+
+table.host-grid td img {
+  border: 0;
+}
+
+table.host-grid td.empty {
+  border: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Host load heatmap (fixed-size container, auto-scaling squares)
+   --------------------------------------------------------------------------- */
+
+.heatmap-container {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  margin: 6px 0;
+  border: 1px solid rgb(180,180,180);
+  overflow: hidden;
+  line-height: 0;
+  font-size: 0;
+}
+
+.heatmap-container a {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+
+.heatmap-container a:hover {
+  opacity: 0.7;
+}
+
+.heatmap-container a.unused {
+  visibility: hidden;
+}
+
+/* ---------------------------------------------------------------------------
+   Host detail view
+   --------------------------------------------------------------------------- */
+
+table.host-info {
+  margin: 0 auto 8px auto;
+  text-align: left;
+}
+
+table.host-info td {
+  padding: 2px 6px;
+}
+
+table.host-info td.label {
+  font-weight: bold;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.metric-group-header {
+  font: bold 11pt helvetica, sans-serif;
+  color: rgb(247,142,14);
+  margin: 8px 0 4px 0;
+  padding: 2px 0;
+  border-bottom: 1px solid rgb(200,200,200);
+  text-align: center;
+}
+
+table.metric-grid {
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+
+table.metric-grid td {
+  padding: 2px;
+  vertical-align: top;
+}
+
+table.metric-grid td.empty {
+  border: none;
+}
+
+.img_view {
+  float: left;
+  margin: 0 0 10px 10px;
+}
+
+/* ---------------------------------------------------------------------------
+   Summary graphs section
+   --------------------------------------------------------------------------- */
+
+.summary-graphs {
+  margin: 8px auto;
+  clear: both;
+  text-align: center;
+}
+
+.summary-graphs img {
+  border: 0;
+  margin: 2px;
+}
+
+/* ---------------------------------------------------------------------------
+   Footer
+   --------------------------------------------------------------------------- */
+
+.page-footer {
+  clear: both;
+  border-top: 1px solid rgb(200,200,200);
+  margin-top: 10px;
+  padding: 4px 0;
+  font: 10pt/12pt helvetica, sans-serif;
+  color: rgb(100,100,100);
+  text-align: center;
+}
